@@ -1,92 +1,113 @@
-# \# Heart Disease Classifier
+# Heart Disease Classifier
 
-# 
+A Machine Learning Project for Heart Disease Classification using Logistic Regression and Streamlit.
 
-# \## Project Description
+## Project Overview
 
-# A machine learning project for heart disease classification using a trained machine learning model and Streamlit.
+Heart Disease Classifier is a machine learning application designed to demonstrate the use of predictive modeling in heart disease classification.
 
-# 
+The project uses a trained Logistic Regression model and a Streamlit web application to provide an interactive interface for working with the classification model.
 
-# \## Project Files
+## Key Features
 
-# \- `app.py`: Main Streamlit application.
+- Machine learning-based heart disease classification.
+- Trained Logistic Regression model.
+- Interactive Streamlit web application.
+- Jupyter Notebook for project development and analysis.
+- Reproducible environment setup using `requirements.txt`.
 
-# \- `heart\_disease\_logistic\_model.joblib`: Trained machine learning model.
+## Project Structure
 
-# \- `requirements.txt`: Required Python libraries.
+```text
+Heart-Disease-Classifier/
+│
+├── app.py
+├── heart_disease_logistic_model.joblib
+├── heart-disease-classification-phase-1.ipynb
+├── __notebook_source__.ipynb
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-# \- `heart-disease-classification-phase-1.ipynb`: Project notebook.
+## Technologies Used
 
-# \- `\_\_notebook\_source\_\_.ipynb`: Notebook source.
+- Python
+- Scikit-learn
+- Streamlit
+- Joblib
+- Jupyter Notebook
 
-# 
+## Installation and Setup
 
-# \## Installation and Setup
+### 1. Clone the Repository
 
-# 
+```bash
+git clone https://github.com/al-HarethSobehDev/Heart-Disease-Classifier.git
+```
 
-# 1\. Install Python.
+### 2. Navigate to the Project Directory
 
-# 2\. Extract the project ZIP file.
+```bash
+cd Heart-Disease-Classifier
+```
 
-# 3\. Open CMD inside the project folder.
+### 3. Create a Virtual Environment
 
-# 4\. Create a virtual environment:
+```bash
+py -m venv venv
+```
 
-# 
+### 4. Activate the Virtual Environment
 
-# ```cmd
+On Windows:
 
-# py -m venv venv
+```bash
+venv\Scripts\activate
+```
 
-# ```
+### 5. Install Dependencies
 
-# 
+```bash
+py -m pip install -r requirements.txt
+```
 
-# 5\. Activate it:
+### 6. Run the Application
 
-# 
+```bash
+py -m streamlit run app.py
+```
 
-# ```cmd
+### 7. Open the Application
 
-# venv\\Scripts\\activate
+After running the command, Streamlit will display a local URL in the terminal. Open that URL in your web browser.
 
-# ```
+## Model Information
 
-# 
+The project uses a trained Logistic Regression model stored in:
 
-# 6\. Install dependencies:
+`heart_disease_logistic_model.joblib`
 
-# 
+**Important:** Keep the model file in the same directory as `app.py` so the application can load it correctly.
 
-# ```cmd
+## Notebook
 
-# py -m pip install -r requirements.txt
+The project includes Jupyter Notebook files containing the development and analysis work:
 
-# ```
+- `heart-disease-classification-phase-1.ipynb`
+- `__notebook_source__.ipynb`
 
-# 
+## Disclaimer
 
-# 7\. Run the application:
+This project is intended for educational and research purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment.
 
-# 
+## Author
 
-# ```cmd
+**Hareth Sobeh**
 
-# py -m streamlit run app.py
+GitHub: [@al-HarethSobehDev](https://github.com/al-HarethSobehDev)
 
-# ```
+---
 
-# 
-
-# 8\. Open the local URL displayed in the terminal.
-
-# 
-
-# \## Important
-
-# Keep `heart\_disease\_logistic\_model.joblib` in the same folder as `app.py`.
-
-
+If you find this project useful, feel free to explore the repository and contribute.
 
